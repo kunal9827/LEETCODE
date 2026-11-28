@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/kunal9827/LEETCODE/tree/master/0018-4sum) |
 | [0046-permutations](https://github.com/kunal9827/LEETCODE/tree/master/0046-permutations) |
 | [0057-insert-interval](https://github.com/kunal9827/LEETCODE/tree/master/0057-insert-interval) |
+| [0064-minimum-path-sum](https://github.com/kunal9827/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/kunal9827/LEETCODE/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/kunal9827/LEETCODE/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/kunal9827/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/kunal9827/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/kunal9827/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/kunal9827/LEETCODE/tree/master/0091-decode-ways) |
 | [0152-maximum-product-subarray](https://github.com/kunal9827/LEETCODE/tree/master/0152-maximum-product-subarray) |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/kunal9827/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/kunal9827/LEETCODE/tree/master/0079-word-search) |
 | [0542-01-matrix](https://github.com/kunal9827/LEETCODE/tree/master/0542-01-matrix) |
 ## Linked List
