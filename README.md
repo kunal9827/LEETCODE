@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/kunal9827/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0295-find-median-from-data-stream](https://github.com/kunal9827/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kunal9827/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kunal9827/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/kunal9827/LEETCODE/tree/master/0131-palindrome-partitioning) |
 | [0224-basic-calculator](https://github.com/kunal9827/LEETCODE/tree/master/0224-basic-calculator) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/kunal9827/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kunal9827/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
 | ------- |
