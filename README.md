@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/kunal9827/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/kunal9827/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/kunal9827/LEETCODE/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/kunal9827/LEETCODE/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/kunal9827/LEETCODE/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kunal9827/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/kunal9827/LEETCODE/tree/master/0219-contains-duplicate-ii) |
@@ -217,11 +218,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/kunal9827/LEETCODE/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/kunal9827/LEETCODE/tree/master/0200-number-of-islands) |
 ## Matrix
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/kunal9827/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/kunal9827/LEETCODE/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/kunal9827/LEETCODE/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/kunal9827/LEETCODE/tree/master/0221-maximal-square) |
 | [0542-01-matrix](https://github.com/kunal9827/LEETCODE/tree/master/0542-01-matrix) |
 ## Linked List
@@ -235,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/kunal9827/LEETCODE/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/kunal9827/LEETCODE/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/kunal9827/LEETCODE/tree/master/0542-01-matrix) |
 ## Simulation
@@ -257,4 +261,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/kunal9827/LEETCODE/tree/master/0295-find-median-from-data-stream) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/kunal9827/LEETCODE/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
