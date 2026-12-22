@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/kunal9827/LEETCODE/tree/master/0014-longest-common-prefix) |
+| [0016-3sum-closest](https://github.com/kunal9827/LEETCODE/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/kunal9827/LEETCODE/tree/master/0018-4sum) |
 | [0046-permutations](https://github.com/kunal9827/LEETCODE/tree/master/0046-permutations) |
 | [0057-insert-interval](https://github.com/kunal9827/LEETCODE/tree/master/0057-insert-interval) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kunal9827/LEETCODE/tree/master/0005-longest-palindromic-substring) |
+| [0016-3sum-closest](https://github.com/kunal9827/LEETCODE/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/kunal9827/LEETCODE/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/kunal9827/LEETCODE/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0088-merge-sorted-array](https://github.com/kunal9827/LEETCODE/tree/master/0088-merge-sorted-array) |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/kunal9827/LEETCODE/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/kunal9827/LEETCODE/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/kunal9827/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kunal9827/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
