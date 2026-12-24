@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/kunal9827/LEETCODE/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/kunal9827/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0224-basic-calculator](https://github.com/kunal9827/LEETCODE/tree/master/0224-basic-calculator) |
+| [0415-add-strings](https://github.com/kunal9827/LEETCODE/tree/master/0415-add-strings) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kunal9827/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kunal9827/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/kunal9827/LEETCODE/tree/master/3360-stone-removal-game) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/kunal9827/LEETCODE/tree/master/0091-decode-ways) |
 | [0131-palindrome-partitioning](https://github.com/kunal9827/LEETCODE/tree/master/0131-palindrome-partitioning) |
 | [0224-basic-calculator](https://github.com/kunal9827/LEETCODE/tree/master/0224-basic-calculator) |
+| [0415-add-strings](https://github.com/kunal9827/LEETCODE/tree/master/0415-add-strings) |
 | [1768-merge-strings-alternately](https://github.com/kunal9827/LEETCODE/tree/master/1768-merge-strings-alternately) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/kunal9827/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kunal9827/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/kunal9827/LEETCODE/tree/master/0415-add-strings) |
 | [3360-stone-removal-game](https://github.com/kunal9827/LEETCODE/tree/master/3360-stone-removal-game) |
 ## Knapsack Problem
 |  |
