@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/kunal9827/LEETCODE/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/kunal9827/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/kunal9827/LEETCODE/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/kunal9827/LEETCODE/tree/master/0171-excel-sheet-column-number) |
 | [0224-basic-calculator](https://github.com/kunal9827/LEETCODE/tree/master/0224-basic-calculator) |
 | [0400-nth-digit](https://github.com/kunal9827/LEETCODE/tree/master/0400-nth-digit) |
 | [0415-add-strings](https://github.com/kunal9827/LEETCODE/tree/master/0415-add-strings) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/kunal9827/LEETCODE/tree/master/0091-decode-ways) |
 | [0131-palindrome-partitioning](https://github.com/kunal9827/LEETCODE/tree/master/0131-palindrome-partitioning) |
 | [0168-excel-sheet-column-title](https://github.com/kunal9827/LEETCODE/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/kunal9827/LEETCODE/tree/master/0171-excel-sheet-column-number) |
 | [0224-basic-calculator](https://github.com/kunal9827/LEETCODE/tree/master/0224-basic-calculator) |
 | [0415-add-strings](https://github.com/kunal9827/LEETCODE/tree/master/0415-add-strings) |
 | [1768-merge-strings-alternately](https://github.com/kunal9827/LEETCODE/tree/master/1768-merge-strings-alternately) |
