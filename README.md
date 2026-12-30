@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/kunal9827/LEETCODE/tree/master/0435-non-overlapping-intervals) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kunal9827/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/kunal9827/LEETCODE/tree/master/0496-next-greater-element-i) |
+| [0539-minimum-time-difference](https://github.com/kunal9827/LEETCODE/tree/master/0539-minimum-time-difference) |
 | [0542-01-matrix](https://github.com/kunal9827/LEETCODE/tree/master/0542-01-matrix) |
 | [0621-task-scheduler](https://github.com/kunal9827/LEETCODE/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/kunal9827/LEETCODE/tree/master/0912-sort-an-array) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/kunal9827/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 | [0435-non-overlapping-intervals](https://github.com/kunal9827/LEETCODE/tree/master/0435-non-overlapping-intervals) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kunal9827/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0539-minimum-time-difference](https://github.com/kunal9827/LEETCODE/tree/master/0539-minimum-time-difference) |
 | [0621-task-scheduler](https://github.com/kunal9827/LEETCODE/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/kunal9827/LEETCODE/tree/master/0912-sort-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kunal9827/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0400-nth-digit](https://github.com/kunal9827/LEETCODE/tree/master/0400-nth-digit) |
 | [0415-add-strings](https://github.com/kunal9827/LEETCODE/tree/master/0415-add-strings) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kunal9827/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0539-minimum-time-difference](https://github.com/kunal9827/LEETCODE/tree/master/0539-minimum-time-difference) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kunal9827/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/kunal9827/LEETCODE/tree/master/3360-stone-removal-game) |
 ## String
@@ -179,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/kunal9827/LEETCODE/tree/master/0171-excel-sheet-column-number) |
 | [0224-basic-calculator](https://github.com/kunal9827/LEETCODE/tree/master/0224-basic-calculator) |
 | [0415-add-strings](https://github.com/kunal9827/LEETCODE/tree/master/0415-add-strings) |
+| [0539-minimum-time-difference](https://github.com/kunal9827/LEETCODE/tree/master/0539-minimum-time-difference) |
 | [1768-merge-strings-alternately](https://github.com/kunal9827/LEETCODE/tree/master/1768-merge-strings-alternately) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/kunal9827/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kunal9827/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
